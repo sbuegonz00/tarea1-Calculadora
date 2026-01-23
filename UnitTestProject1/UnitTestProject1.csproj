@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Calculadora\Calculadora.csproj" />
+    <ProjectReference Include="..\calculadora\Calculadora.csproj" />
   </ItemGroup>
 
   <ItemGroup>
